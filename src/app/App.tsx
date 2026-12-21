@@ -1,6 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from "preact/hooks";
 import type { Profile } from "../core/model";
-import { dialects, stages } from "../core/language";
 import { createHablaDatabase, type HablaDatabase } from "../store/database";
 import { dueCards, listCards, loadDiagnosticsMirror, loadProfile, saveDiagnosticsMirror, saveProfile } from "../store/repository";
 import { restoreDiagnostics, setDiagnosticsSink } from "../core/errors";
@@ -19,10 +18,10 @@ type Route =
 
 const sections: SettingsSection[] = ["providers", "learning", "data", "appearance", "about"];
 const navItems = [
-  { label: "Capture", marker: "01", route: "capture" },
-  { label: "Journal", marker: "02", route: "journal" },
-  { label: "Review", marker: "03", route: "review" },
-  { label: "Progress", marker: "04", route: "progress" },
+  { label: "Write", route: "capture" },
+  { label: "Journal", route: "journal" },
+  { label: "Review", route: "review" },
+  { label: "Progress", route: "progress" },
 ] as const;
 
 function parseRoute(): Route {
@@ -189,39 +188,31 @@ export default function App() {
   return isWelcome ? (
     <WelcomeScreen profile={profile} onProfileChange={saveCurrentProfile} onNavigate={navigate} />
   ) : (
-    <div class="instrument-shell">
+    <div class="shell">
       <header class="topbar">
-        <a class="wordmark" href="#/" aria-label="Habla home"><span class="wordmark-dot" aria-hidden="true" /><span>HABLA</span></a>
-        <div class="topbar-status" aria-label="Learning profile"><span class="status-chip">STAGE {profile.stage}</span><span class="status-divider" aria-hidden="true" /><span class="status-chip status-chip-dialect">{profile.dialect.toUpperCase()}</span></div>
-        <button class="theme-toggle" type="button" onClick={() => void saveCurrentProfile({ ...profile, theme: effectiveTheme === "dark" ? "light" : "dark" })} aria-label={`Switch to ${effectiveTheme === "dark" ? "light" : "dark"} theme`}><span class="theme-mark" aria-hidden="true">{effectiveTheme === "dark" ? "◐" : "◑"}</span><span>{effectiveTheme === "dark" ? "LIGHT" : "DARK"}</span></button>
+        <a class="wordmark" href="#/" aria-label="Habla home"><span class="wordmark-mark" aria-hidden="true" /><span>HABLA</span></a>
+        <nav class="topnav" aria-label="Main navigation">
+          {navItems.map((item) => <a key={item.route} href={routeHref(item.route)} class={activeRoute.kind === item.route ? "is-active" : ""} aria-current={activeRoute.kind === item.route ? "page" : undefined}>{item.label}</a>)}
+        </nav>
+        <div class="topbar-status" aria-label="Learning profile">
+          <span>Stage {profile.stage}</span>
+          <span>{profile.dialect}</span>
+          <span class="due-count">{dueCount} due</span>
+        </div>
+        <button class="theme-toggle" type="button" onClick={() => void saveCurrentProfile({ ...profile, theme: effectiveTheme === "dark" ? "light" : "dark" })} aria-label={`Switch to ${effectiveTheme === "dark" ? "light" : "dark"} theme`}>{effectiveTheme === "dark" ? "Light" : "Dark"}</button>
       </header>
 
-      <div class="desktop-frame">
-        <aside class="rail" aria-label="Main navigation">
-          <div class="rail-label">PRACTICE / 01</div>
-          <nav class="rail-nav">
-            {navItems.map((item) => <a key={item.route} class={`rail-link${activeRoute.kind === item.route ? " is-active" : ""}`} href={routeHref(item.route)} aria-current={activeRoute.kind === item.route ? "page" : undefined}><span class="rail-marker">{item.marker}</span><span>{item.label}</span></a>)}
-          </nav>
-          <div class="rail-bottom"><div class="lcd" aria-label={`${dueCount} cards due`}><span class="lcd-label">DUE TODAY</span><span class="lcd-reading" aria-hidden="true">{String(dueCount).padStart(2, "0")}</span><span class="lcd-caption">CARDS</span></div><a class="settings-link" href="#/settings/providers" aria-current={activeRoute.kind === "settings" ? "page" : undefined}>SETTINGS <span aria-hidden="true">↗</span></a></div>
-        </aside>
-
+      <div class="main-column">
         {activeRoute.kind === "capture" && <CaptureScreen db={db} profile={profile} onNavigate={navigate} onStoreChange={refreshStore} />}
         {activeRoute.kind === "entry" && <EntryScreen key={`${activeRoute.id}-${revision}`} db={db} profile={profile} entryId={activeRoute.id} onNavigate={navigate} onStoreChange={refreshStore} />}
         {activeRoute.kind === "practice" && <PracticeScreen key={activeRoute.id} db={db} profile={profile} sentenceId={activeRoute.id} onNavigate={navigate} onStoreChange={refreshStore} />}
         {activeRoute.kind === "journal" && <JournalScreen key={revision} db={db} profile={profile} onNavigate={navigate} onStoreChange={refreshStore} />}
         {activeRoute.kind === "review" && <ReviewScreen db={db} profile={profile} onNavigate={navigate} onStoreChange={refreshStore} />}
         {activeRoute.kind === "progress" && <ProgressScreen key={revision} db={db} profile={profile} onNavigate={navigate} onStoreChange={refreshStore} />}
-        {activeRoute.kind === "settings" && <main class="settings-view"><SettingsScreen db={db} profile={profile} section={activeRoute.section} onProfileChange={saveCurrentProfile} onDataChanged={refreshStore} /></main>}
-
-        <aside class="inspector" aria-label="Learning setup">
-          <span class="eyebrow">YOUR STARTING POINT</span>
-          <div class="inspector-section"><span class="inspector-index">01 / STAGE</span><h2>Stage {profile.stage} · {stages[profile.stage].label}</h2><p>Stage guidance is a model prompt and heuristic check. It does not verify grammar or meaning.</p></div>
-          <div class="inspector-section"><span class="inspector-index">02 / DIALECT</span><h2>{dialects[profile.dialect].label}</h2><p>Uses <em>{dialects[profile.dialect].pronouns}</em>. {dialects[profile.dialect].note}</p></div>
-          <div class="inspector-note"><span class="inspector-note-mark" aria-hidden="true">i</span><p>Your journal stays on this device unless you send an entry to your chosen provider.</p></div>
-        </aside>
+        {activeRoute.kind === "settings" && <SettingsScreen db={db} profile={profile} section={activeRoute.section} onProfileChange={saveCurrentProfile} onDataChanged={refreshStore} />}
       </div>
 
-      <nav class="mobile-nav" aria-label="Main navigation">{navItems.map((item) => <a key={item.route} href={routeHref(item.route)} class={activeRoute.kind === item.route ? "is-active" : ""} aria-current={activeRoute.kind === item.route ? "page" : undefined}><span class="mobile-nav-marker">{item.marker}</span><span>{item.label}</span></a>)}</nav>
+      <nav class="mobile-nav" aria-label="Main navigation">{navItems.map((item) => <a key={item.route} href={routeHref(item.route)} class={activeRoute.kind === item.route ? "is-active" : ""} aria-current={activeRoute.kind === item.route ? "page" : undefined}>{item.label}</a>)}</nav>
 
       {offlineReady && <div class="toast" role="status">Offline shell is ready.</div>}
       {updateAvailable && <div class="update-banner" role="status"><span>{updatePaused ? "Update ready. Finish this activity before reloading." : "An app update is ready."}</span><button class="button outline" type="button" disabled={updatePaused || !updateSw} onClick={() => updateSw?.()}>Reload to update</button></div>}

@@ -9,7 +9,7 @@ async function skipSetup(page: import("@playwright/test").Page): Promise<void> {
 
 test("first run leads to the typed capture path and theme control", async ({ page }) => {
   await skipSetup(page);
-  await expect(page.getByLabel("TODAY, IN YOUR WORDS")).toBeVisible();
+  await expect(page.getByLabel("Today, in your words")).toBeVisible();
   await expect(page.getByText("Choose a provider in Settings.")).toBeVisible();
   await page.getByRole("button", { name: "Switch to light theme" }).click();
   await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
@@ -18,7 +18,7 @@ test("first run leads to the typed capture path and theme control", async ({ pag
 test("draft count updates as the entry is typed", async ({ page }) => {
   await skipSetup(page);
   const entry = "I made breakfast and walked by the river.";
-  await page.getByLabel("TODAY, IN YOUR WORDS").fill(entry);
+  await page.getByLabel("Today, in your words").fill(entry);
   await expect(page.getByText(`${entry.length} / 2,000`)).toBeVisible();
 });
 
@@ -45,16 +45,16 @@ test("entry is translated, explicitly confirmed, and reviewed with undo", async 
   });
   await skipSetup(page);
   await page.goto("/#/settings/providers");
-  await page.getByLabel("PROVIDER", { exact: true }).selectOption("openai");
-  await page.getByLabel("API KEY").fill("test-key-only");
+  await page.getByLabel("Provider", { exact: true }).selectOption("openai");
+  await page.getByLabel("API key").fill("test-key-only");
   await page.getByRole("button", { name: "Save key" }).click();
-  await page.getByLabel("MODEL ID").fill("fixture-model");
+  await page.getByLabel("Model ID").fill("fixture-model");
   await page.getByRole("button", { name: "List models" }).click();
   await expect(page.getByText("Connected. 1 model listed.", { exact: true })).toBeVisible();
   await page.getByRole("button", { name: "Save provider settings" }).click();
   await page.goto("/#/");
-  await page.getByLabel("TODAY, IN YOUR WORDS").fill("I like coffee.");
-  await page.getByRole("button", { name: "BEGIN ENTRY" }).click();
+  await page.getByLabel("Today, in your words").fill("I like coffee.");
+  await page.getByRole("button", { name: "Begin entry" }).click();
   await expect(page.getByRole("heading", { name: "One line at a time." })).toBeVisible();
   await page.getByRole("button", { name: "Reveal Spanish" }).click();
   await expect(page.getByText("Me gusta el café.", { exact: true })).toBeVisible();
@@ -117,7 +117,7 @@ test("backup import merges new records without removing local review data", asyn
     reviewLogs: [],
   };
   await page.goto("/#/settings/data");
-  await page.getByLabel("IMPORT BACKUP").setInputFiles({
+  await page.getByLabel("Import backup").setInputFiles({
     name: "habla-backup.json",
     mimeType: "application/json",
     buffer: Buffer.from(JSON.stringify(backup)),
@@ -127,7 +127,7 @@ test("backup import merges new records without removing local review data", asyn
   // ambiguous. This text is unique to the import result.
   await expect(page.getByText("Merged 1 new entry.")).toBeVisible();
   await page.goto("/#/");
-  await expect(page.getByLabel("TODAY, IN YOUR WORDS")).toHaveValue("Imported draft.");
+  await expect(page.getByLabel("Today, in your words")).toHaveValue("Imported draft.");
   await page.goto("/#/review");
   await expect(page.getByText("I have coffee.", { exact: true })).toBeVisible({ timeout: 10_000 });
 });

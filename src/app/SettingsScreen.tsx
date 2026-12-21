@@ -58,7 +58,7 @@ export default function SettingsScreen({ db, profile, section, onProfileChange, 
         ))}
       </aside>
       <section class="settings-content" aria-labelledby="settings-title">
-        <div class="screen-kicker">HABLA / SETTINGS / {section.toUpperCase()}</div>
+        <div class="screen-kicker">Habla settings</div>
         <h1 id="settings-title">{sections.find((item) => item.id === section)?.label ?? "Settings"}</h1>
         {section === "providers" && <ProviderSettings db={db} profile={draft} onChange={setDraft} onSaved={save} />}
         {section === "learning" && <LearningSettings db={db} profile={draft} savedDialect={profile.dialect} onChange={setDraft} onSaved={save} />}
@@ -122,7 +122,7 @@ function ProviderSettings({ db, profile, onChange, onSaved }: { db: HablaDatabas
   return (
     <div class="settings-stack">
       <div class="settings-card">
-        <label class="field-label" for="provider-kind">PROVIDER</label>
+        <label class="field-label" for="provider-kind">Provider</label>
         <select id="provider-kind" value={profile.provider} onChange={(event) => chooseProvider(event.currentTarget.value as Profile["provider"])}>
           <option value="none">Choose later</option>
           <option value="anthropic">Anthropic</option>
@@ -131,7 +131,7 @@ function ProviderSettings({ db, profile, onChange, onSaved }: { db: HablaDatabas
         </select>
         {profile.provider !== "none" && profile.provider !== "anthropic" && (
           <>
-            <label class="field-label" for="provider-url">PROVIDER URL</label>
+            <label class="field-label" for="provider-url">Provider URL</label>
             <input id="provider-url" type="url" value={profile.providerBaseUrl} onInput={(event) => update({ providerBaseUrl: event.currentTarget.value })} placeholder="https://provider.example/v1" autoComplete="url" />
             <p class="field-help">Use HTTPS for remote providers. HTTP is accepted only for localhost.</p>
           </>
@@ -141,7 +141,7 @@ function ProviderSettings({ db, profile, onChange, onSaved }: { db: HablaDatabas
 
         {profile.provider !== "none" && profile.provider !== "ollama" && (
           <>
-            <label class="field-label" for="provider-key">API KEY</label>
+            <label class="field-label" for="provider-key">API key</label>
             <div class="inline-field">
               <input ref={keyInputRef} id="provider-key" type="password" value={keyInput} onInput={(event) => setKeyInput(event.currentTarget.value)} placeholder={keyPresent ? "Saved key present; enter to replace" : "Paste a provider key"} autoComplete="off" spellcheck={false} />
               <button class="button quiet" type="button" onClick={() => setShowKey((shown) => !shown)}>{showKey ? "Hide" : "Show"}</button>
@@ -158,20 +158,20 @@ function ProviderSettings({ db, profile, onChange, onSaved }: { db: HablaDatabas
             <div class="field-divider" />
             <div class="inline-field">
               <div class="field-grow">
-                <label class="field-label" for="provider-model">MODEL ID</label>
+                <label class="field-label" for="provider-model">Model ID</label>
                 <input id="provider-model" value={profile.providerModel} onInput={(event) => update({ providerModel: event.currentTarget.value })} placeholder="Choose from provider list or enter an ID" list="provider-models" autoComplete="off" />
                 <datalist id="provider-models">{models.map((model) => <option value={model} key={model} />)}</datalist>
               </div>
               <button class="button outline model-button" type="button" disabled={busy} onClick={() => void checkConnection()}>{busy ? "Checking" : "List models"}</button>
             </div>
-            <label class="field-label" for="daily-budget">DAILY SOFT LIMIT (USD)</label>
+            <label class="field-label" for="daily-budget">Daily soft limit (USD)</label>
             <input id="daily-budget" type="number" min="0" max="10000" step="0.25" value={profile.dailyBudgetUsd} onInput={(event) => update({ dailyBudgetUsd: Number(event.currentTarget.value) })} />
             <div class="two-columns">
-              <div><label class="field-label" for="input-rate">INPUT USD / 1M TOKENS</label><input id="input-rate" type="number" min="0" step="0.01" value={profile.inputUsdPerMillion} onInput={(event) => update({ inputUsdPerMillion: Number(event.currentTarget.value) })} /></div>
-              <div><label class="field-label" for="output-rate">OUTPUT USD / 1M TOKENS</label><input id="output-rate" type="number" min="0" step="0.01" value={profile.outputUsdPerMillion} onInput={(event) => update({ outputUsdPerMillion: Number(event.currentTarget.value) })} /></div>
+              <div><label class="field-label" for="input-rate">Input USD per 1M tokens</label><input id="input-rate" type="number" min="0" step="0.01" value={profile.inputUsdPerMillion} onInput={(event) => update({ inputUsdPerMillion: Number(event.currentTarget.value) })} /></div>
+              <div><label class="field-label" for="output-rate">Output USD per 1M tokens</label><input id="output-rate" type="number" min="0" step="0.01" value={profile.outputUsdPerMillion} onInput={(event) => update({ outputUsdPerMillion: Number(event.currentTarget.value) })} /></div>
             </div>
             <label class="check-row"><input type="checkbox" checked={profile.allowBudgetOverride} onChange={(event) => update({ allowBudgetOverride: event.currentTarget.checked })} /><span>Allow requests above the daily limit</span></label>
-            <p class="field-help">Today: ${currentUsage} estimate · {usage.requests} requests · {usage.inputTokens + usage.outputTokens} tokens. Prices are entered by you; missing provider token usage is estimated from text length.</p>
+            <p class="field-help">Today: ${currentUsage} estimate, {usage.requests} requests, {usage.inputTokens + usage.outputTokens} tokens. Prices are entered by you; missing provider token usage is estimated from text length.</p>
             {connectionStatus && <p class={connectionStatus.startsWith("Connected") || connectionStatus.includes("saved") || connectionStatus.includes("removed") ? "success-message" : "inline-error"} role="status">{connectionStatus}</p>}
           </>
         )}
@@ -195,11 +195,11 @@ function LearningSettings({ db, profile, savedDialect, onChange, onSaved }: { db
   }, [db, profile.dialect, savedDialect]);
   return (
     <div class="settings-card settings-stack">
-      <label class="field-label" for="learning-stage">CURRENT STAGE</label>
+      <label class="field-label" for="learning-stage">Current stage</label>
       <select id="learning-stage" value={profile.stage} onChange={(event) => onChange({ ...profile, stage: Number(event.currentTarget.value) as StageId })}>
         {([0, 1, 2, 3, 4] as StageId[]).map((stage) => <option value={stage} key={stage}>{stage} · {stages[stage].label}</option>)}
       </select>
-      <label class="field-label" for="learning-dialect">TARGET DIALECT</label>
+      <label class="field-label" for="learning-dialect">Target dialect</label>
       <select id="learning-dialect" value={profile.dialect} onChange={(event) => onChange({ ...profile, dialect: event.currentTarget.value as DialectId })}>
         {Object.entries(dialects).map(([id, dialect]) => <option value={id} key={id}>{dialect.label} · {dialect.pronouns}</option>)}
       </select>
@@ -208,8 +208,8 @@ function LearningSettings({ db, profile, savedDialect, onChange, onSaved }: { db
       <p class="field-help">Adding a provider key later does not turn this off. Pattern-bank cards and your own journal both feed the same review queue.</p>
       <label class="check-row"><input type="checkbox" checked={profile.accentInsensitiveDiff} onChange={(event) => onChange({ ...profile, accentInsensitiveDiff: event.currentTarget.checked })} /><span>Treat accent differences as matches in rough checks</span></label>
       <div class="two-columns">
-        <div><label class="field-label" for="new-limit">NEW CARDS / DAY</label><input id="new-limit" type="number" min="0" max="100" value={profile.dailyNewLimit} onInput={(event) => onChange({ ...profile, dailyNewLimit: Number(event.currentTarget.value) })} /></div>
-        <div><label class="field-label" for="review-limit">REVIEWS / DAY</label><input id="review-limit" type="number" min="1" max="500" value={profile.dailyReviewLimit} onInput={(event) => onChange({ ...profile, dailyReviewLimit: Number(event.currentTarget.value) })} /></div>
+        <div><label class="field-label" for="new-limit">New cards per day</label><input id="new-limit" type="number" min="0" max="100" value={profile.dailyNewLimit} onInput={(event) => onChange({ ...profile, dailyNewLimit: Number(event.currentTarget.value) })} /></div>
+        <div><label class="field-label" for="review-limit">Reviews per day</label><input id="review-limit" type="number" min="1" max="500" value={profile.dailyReviewLimit} onInput={(event) => onChange({ ...profile, dailyReviewLimit: Number(event.currentTarget.value) })} /></div>
       </div>
       <button class="button primary" type="button" onClick={() => void onSaved()}>Save learning settings</button>
     </div>
@@ -278,20 +278,20 @@ function DataSettings({ db, onDataChanged }: { db: HablaDatabase; onDataChanged:
   return (
     <div class="settings-stack">
       <div class="settings-card settings-stack">
-        <div class="info-row"><span>STORAGE USED</span><strong>{toMegabytes(estimate?.usage)}</strong></div>
-        <div class="info-row"><span>QUOTA</span><strong>{toMegabytes(estimate?.quota)}</strong></div>
-        <div class="info-row"><span>PERSISTENCE</span><strong>{persisted === null ? "UNKNOWN" : persisted ? "GRANTED" : "NOT GRANTED"}</strong></div>
+        <div class="info-row"><span>Storage used</span><strong>{toMegabytes(estimate?.usage)}</strong></div>
+        <div class="info-row"><span>Quota</span><strong>{toMegabytes(estimate?.quota)}</strong></div>
+        <div class="info-row"><span>Persistence</span><strong>{persisted === null ? "Unknown" : persisted ? "Granted" : "Not granted"}</strong></div>
         <p class="field-help">Browser storage can be evicted. Export a backup regularly. Imports merge by record ID; conflicting records stop the import without changing local data. Provider settings and keys are never imported.</p>
         <div class="button-row"><button class="button outline" type="button" onClick={() => void requestPersistence()}>Request persistence</button><button class="button outline" type="button" onClick={() => void exportFile()}>Export backup</button></div>
-        <label class="field-label" for="backup-file">IMPORT BACKUP</label>
+        <label class="field-label" for="backup-file">Import backup</label>
         <input id="backup-file" type="file" accept="application/json,.json" disabled={busy} onChange={(event) => void importFile(event.currentTarget.files?.[0])} />
         {message && <p class="field-help" role="status">{message}</p>}
       </div>
       <SyncSettings db={db} />
       <div class="settings-card danger-zone">
-        <div class="field-label">DELETE LOCAL DATA</div>
+        <div class="field-label">Delete local data</div>
         <p>Remove entries, cards, review history, provider settings, saved key, and model-related metadata from this browser. Export first if you need a copy.</p>
-        <label class="field-label" for="delete-word">TYPE DELETE TO CONTINUE</label>
+        <label class="field-label" for="delete-word">Type DELETE to continue</label>
         <input id="delete-word" value={deleteWord} onInput={(event) => setDeleteWord(event.currentTarget.value)} autoComplete="off" />
         <button class="button danger" type="button" disabled={deleteWord !== "DELETE" || busy} onClick={() => void removeAll()}>Delete everything</button>
       </div>
@@ -393,19 +393,19 @@ function SyncSettings({ db }: { db: HablaDatabase }) {
 
   return (
     <div class="settings-card settings-stack">
-      <div class="field-label">SYNC</div>
+      <div class="field-label">Sync</div>
       <p class="field-help">
         Optional: back up and merge your entries to a remote store you control. Nothing syncs automatically — press
         "Sync now" whenever you want to push and pull changes.
       </p>
       {configured && (
         <p class="info-row">
-          <span>CURRENT TARGET</span>
+          <span>Current target</span>
           <strong>{configured === "supabase" ? "Supabase" : "Git repository"}</strong>
         </p>
       )}
       <label class="field-label" for="sync-adapter">
-        {configured ? "REPLACE WITH" : "TARGET TYPE"}
+        {configured ? "Replace with" : "Target type"}
       </label>
       <select id="sync-adapter" value={adapterKind} onChange={(event) => setAdapterKind(event.currentTarget.value as SyncAdapterKind)}>
         <option value="supabase">Supabase</option>
@@ -414,27 +414,27 @@ function SyncSettings({ db }: { db: HablaDatabase }) {
 
       {adapterKind === "supabase" && (
         <>
-          <label class="field-label" for="supabase-url">PROJECT REST URL</label>
+          <label class="field-label" for="supabase-url">Project REST URL</label>
           <input id="supabase-url" type="url" value={supabaseForm.projectUrl} onInput={(event) => setSupabaseForm({ ...supabaseForm, projectUrl: event.currentTarget.value })} placeholder="https://xyzcompany.supabase.co/rest/v1" autoComplete="off" />
           <p class="field-help">Include the /rest/v1 path, not just the project domain.</p>
-          <label class="field-label" for="supabase-key">API KEY</label>
+          <label class="field-label" for="supabase-key">API key</label>
           <input id="supabase-key" type="password" value={supabaseForm.apiKey} onInput={(event) => setSupabaseForm({ ...supabaseForm, apiKey: event.currentTarget.value })} placeholder={configured === "supabase" ? "Saved key present; enter to replace" : "Service or anon key"} autoComplete="off" spellcheck={false} />
           <div class="two-columns">
-            <div><label class="field-label" for="supabase-table">TABLE</label><input id="supabase-table" value={supabaseForm.table} onInput={(event) => setSupabaseForm({ ...supabaseForm, table: event.currentTarget.value })} placeholder="habla_backups" autoComplete="off" /></div>
-            <div><label class="field-label" for="supabase-row">ROW ID</label><input id="supabase-row" value={supabaseForm.rowId} onInput={(event) => setSupabaseForm({ ...supabaseForm, rowId: event.currentTarget.value })} placeholder="default" autoComplete="off" /></div>
+            <div><label class="field-label" for="supabase-table">Table</label><input id="supabase-table" value={supabaseForm.table} onInput={(event) => setSupabaseForm({ ...supabaseForm, table: event.currentTarget.value })} placeholder="habla_backups" autoComplete="off" /></div>
+            <div><label class="field-label" for="supabase-row">Row ID</label><input id="supabase-row" value={supabaseForm.rowId} onInput={(event) => setSupabaseForm({ ...supabaseForm, rowId: event.currentTarget.value })} placeholder="default" autoComplete="off" /></div>
           </div>
         </>
       )}
 
       {adapterKind === "git" && (
         <>
-          <label class="field-label" for="git-repo">REPOSITORY (OWNER/REPO)</label>
+          <label class="field-label" for="git-repo">Repository (owner/repo)</label>
           <input id="git-repo" value={gitForm.repo} onInput={(event) => setGitForm({ ...gitForm, repo: event.currentTarget.value })} placeholder="yourname/habla-backup" autoComplete="off" />
           <div class="two-columns">
-            <div><label class="field-label" for="git-path">FILE PATH</label><input id="git-path" value={gitForm.path} onInput={(event) => setGitForm({ ...gitForm, path: event.currentTarget.value })} placeholder="backup.json" autoComplete="off" /></div>
-            <div><label class="field-label" for="git-branch">BRANCH (OPTIONAL)</label><input id="git-branch" value={gitForm.branch} onInput={(event) => setGitForm({ ...gitForm, branch: event.currentTarget.value })} placeholder="main" autoComplete="off" /></div>
+            <div><label class="field-label" for="git-path">File path</label><input id="git-path" value={gitForm.path} onInput={(event) => setGitForm({ ...gitForm, path: event.currentTarget.value })} placeholder="backup.json" autoComplete="off" /></div>
+            <div><label class="field-label" for="git-branch">Branch (optional)</label><input id="git-branch" value={gitForm.branch} onInput={(event) => setGitForm({ ...gitForm, branch: event.currentTarget.value })} placeholder="main" autoComplete="off" /></div>
           </div>
-          <label class="field-label" for="git-token">ACCESS TOKEN</label>
+          <label class="field-label" for="git-token">Access token</label>
           <input id="git-token" type="password" value={gitForm.token} onInput={(event) => setGitForm({ ...gitForm, token: event.currentTarget.value })} placeholder={configured === "git" ? "Saved token present; enter to replace" : "Token with repo contents access"} autoComplete="off" spellcheck={false} />
         </>
       )}
@@ -457,11 +457,11 @@ function SyncSettings({ db }: { db: HablaDatabase }) {
 function AppearanceSettings({ profile, onChange, onSaved }: { profile: Profile; onChange: (profile: Profile) => void; onSaved: (profile?: Profile) => Promise<void> }) {
   return (
     <div class="settings-card settings-stack">
-      <label class="field-label" for="theme-choice">THEME</label>
+      <label class="field-label" for="theme-choice">Theme</label>
       <select id="theme-choice" value={profile.theme} onChange={(event) => onChange({ ...profile, theme: event.currentTarget.value as Theme })}>
         <option value="system">System</option><option value="dark">Dark</option><option value="light">Light</option>
       </select>
-      <label class="field-label" for="accent-choice">ACCENT SEED</label>
+      <label class="field-label" for="accent-choice">Accent seed</label>
       <select id="accent-choice" value={profile.accent} onChange={(event) => onChange({ ...profile, accent: event.currentTarget.value as Accent })}>
         <option value="amber">Amber</option><option value="cobalt">Cobalt</option><option value="sage">Sage</option><option value="rose">Rose</option>
       </select>
@@ -486,9 +486,9 @@ function AboutSettings() {
     <div class="settings-card settings-stack">
       <div class="about-mark">HABLA <span>0.1.0</span></div>
       <p>A local-first Spanish practice journal. No account, analytics, or telemetry.</p>
-      <div class="info-row"><span>CODE</span><a href="https://opensource.org/license/mit" target="_blank" rel="noreferrer">MIT</a></div>
-      <div class="info-row"><span>FONTS</span><span>IBM Plex Mono · Source Serif 4 · OFL</span></div>
-      <div class="info-row"><span>LANGUAGE DATA</span><span>Original heuristics · experimental</span></div>
+      <div class="info-row"><span>Code</span><a href="https://opensource.org/license/mit" target="_blank" rel="noreferrer">MIT</a></div>
+      <div class="info-row"><span>Fonts</span><span>IBM Plex Sans, IBM Plex Mono, Source Serif 4 (OFL)</span></div>
+      <div class="info-row"><span>Language data</span><span>Original heuristics · experimental</span></div>
       <p class="field-help">Language validators are simple warnings, not proof of correctness. A sentence must be checked before it enters review.</p>
       <button class="button outline" type="button" onClick={() => void copyDiagnostics()}>Copy diagnostics</button>
       {copyState && <p class="field-help" role="status">{copyState}</p>}
