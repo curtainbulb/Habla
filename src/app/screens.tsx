@@ -34,7 +34,15 @@ export function WelcomeScreen({ profile, onProfileChange, onNavigate }: { profil
   const routeStep = Number(window.location.hash.split("/").at(-1) ?? "1");
   const [step, setStep] = useState(Number.isFinite(routeStep) && routeStep >= 1 && routeStep <= 3 ? routeStep : 1);
   const [draft, setDraft] = useState(profile);
-  useEffect(() => setDraft(profile), [profile]);
+  const syncedProfile = useRef(profile);
+  useEffect(() => {
+    // Sync only when the profile object changes externally. The mount run must
+    // not overwrite edits made before Preact flushed this deferred effect.
+    if (syncedProfile.current !== profile) {
+      syncedProfile.current = profile;
+      setDraft(profile);
+    }
+  }, [profile]);
   const continueStep = async () => {
     if (step < 3) {
       const nextStep = step + 1;

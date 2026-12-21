@@ -42,7 +42,15 @@ const sections: Array<{ id: SettingsSection; label: string }> = [
 export default function SettingsScreen({ db, profile, section, onProfileChange, onDataChanged }: Props) {
   const [draft, setDraft] = useState(profile);
   const [saved, setSaved] = useState("");
-  useEffect(() => setDraft(profile), [profile]);
+  const syncedProfile = useRef(profile);
+  useEffect(() => {
+    // Sync only when the profile object changes externally. The mount run must
+    // not overwrite edits made before Preact flushed this deferred effect.
+    if (syncedProfile.current !== profile) {
+      syncedProfile.current = profile;
+      setDraft(profile);
+    }
+  }, [profile]);
 
   const save = async (next = draft) => {
     await onProfileChange(next);
