@@ -251,7 +251,15 @@ export async function markSentenceWrong(db: HablaDatabase, sentenceId: string): 
 
 export async function dueCards(db: HablaDatabase, now = Date.now()): Promise<ReviewCard[]> {
   const cards = await db.cards.toArray();
-  return cards.filter((card) => card.confirmed && !card.suspended && card.dueAt <= now).sort((a, b) => a.dueAt - b.dueAt);
+  return cards
+    .filter((card) => card.confirmed && !card.suspended && card.dueAt <= now)
+    .sort(
+      (a, b) =>
+        a.dueAt - b.dueAt ||
+        a.createdAt - b.createdAt ||
+        (a.kind === b.kind ? 0 : a.kind === "recall" ? -1 : 1) ||
+        a.id.localeCompare(b.id),
+    );
 }
 
 export async function listCards(db: HablaDatabase): Promise<ReviewCard[]> {

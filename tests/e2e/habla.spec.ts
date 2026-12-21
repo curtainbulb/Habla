@@ -50,7 +50,7 @@ test("entry is translated, explicitly confirmed, and reviewed with undo", async 
   await page.getByRole("button", { name: "Save key" }).click();
   await page.getByLabel("MODEL ID").fill("fixture-model");
   await page.getByRole("button", { name: "List models" }).click();
-  await expect(page.getByRole("status")).toContainText("Connected. 1 model listed.");
+  await expect(page.getByText("Connected. 1 model listed.", { exact: true })).toBeVisible();
   await page.getByRole("button", { name: "Save provider settings" }).click();
   await page.goto("/#/");
   await page.getByLabel("TODAY, IN YOUR WORDS").fill("I like coffee.");
@@ -63,6 +63,9 @@ test("entry is translated, explicitly confirmed, and reviewed with undo", async 
   await expect(page.getByText("I like coffee.", { exact: true })).toBeVisible();
   await page.getByRole("button", { name: /Reveal answer/ }).click();
   await page.getByRole("button", { name: /Good/ }).click();
+  // Confirming a sentence queues a recall and a cloze card, so the session has
+  // a second card; stop here to reach the session summary after one rating.
+  await page.getByRole("button", { name: "Stop here" }).click();
   await expect(page.getByRole("heading", { name: "1 card reviewed." })).toBeVisible();
   await page.getByRole("button", { name: "Undo last rating" }).click();
   await expect(page.getByText("I like coffee.", { exact: true })).toBeVisible();
