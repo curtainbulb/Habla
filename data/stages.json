@@ -1,0 +1,42 @@
+{
+  "0": {
+    "label": "Starting",
+    "allowedTenses": ["present"],
+    "allowedStructures": ["ser/estar/tener/ir/querer/gustar with simple objects", "yes-no questions", "qué/dónde/cuándo/quién questions", "negation with no", "articles", "numbers 0-100"],
+    "maxWords": 8,
+    "newItemsPerEntry": 4,
+    "forbid": ["subjunctive", "compound tenses", "relative clauses", "idioms", "preterite", "imperfect", "future"]
+  },
+  "1": {
+    "label": "Beginning",
+    "allowedTenses": ["present"],
+    "allowedStructures": ["regular -ar/-er/-ir present", "ir a + infinitive", "negation", "time words"],
+    "maxWords": 12,
+    "newItemsPerEntry": 4,
+    "forbid": ["subjunctive", "compound tenses", "relative clauses", "idioms", "preterite", "imperfect"]
+  },
+  "2": {
+    "label": "Building",
+    "allowedTenses": ["present", "preterite"],
+    "allowedStructures": ["preterite of common verbs", "reflexives", "direct object pronouns"],
+    "maxWords": 18,
+    "newItemsPerEntry": 4,
+    "forbid": ["subjunctive", "advanced idioms", "literary forms"]
+  },
+  "3": {
+    "label": "Independent",
+    "allowedTenses": ["present", "preterite", "imperfect", "present perfect"],
+    "allowedStructures": ["imperfect", "present perfect", "comparatives"],
+    "maxWords": 24,
+    "newItemsPerEntry": 4,
+    "forbid": ["subjunctive", "rare idioms", "literary forms"]
+  },
+  "4": {
+    "label": "Connected",
+    "allowedTenses": ["present", "preterite", "imperfect", "present perfect", "future", "conditional", "subjunctive"],
+    "allowedStructures": ["future", "conditional", "basic subjunctive", "imperative"],
+    "maxWords": 28,
+    "newItemsPerEntry": 4,
+    "forbid": ["rare idioms", "literary forms"]
+  }
+}

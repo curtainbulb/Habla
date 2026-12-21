@@ -1,0 +1,19 @@
+{
+  "name": "Habla — Spanish practice journal",
+  "short_name": "Habla",
+  "description": "A local-first Spanish practice journal.",
+  "start_url": "./#/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#101414",
+  "theme_color": "#101414",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

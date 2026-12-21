@@ -1,0 +1,1894 @@
+[
+  {
+    "id": "p0001",
+    "stage": 0,
+    "english": "I have coffee.",
+    "spanishByDialect": {
+      "es-419": "Tengo café.",
+      "es-MX": "Tengo café.",
+      "es-ES": "Tengo café.",
+      "es-AR": "Tengo café."
+    },
+    "gloss": [],
+    "tags": [],
+    "reviewedBy": "",
+    "reviewedOn": ""
+  },
+  {
+    "id": "p0002",
+    "stage": 0,
+    "english": "I want water.",
+    "spanishByDialect": {
+      "es-419": "Quiero agua.",
+      "es-MX": "Quiero agua.",
+      "es-ES": "Quiero agua.",
+      "es-AR": "Quiero agua."
+    },
+    "gloss": [],
+    "tags": [],
+    "reviewedBy": "",
+    "reviewedOn": ""
+  },
+  {
+    "id": "p0003",
+    "stage": 0,
+    "english": "Where is the station?",
+    "spanishByDialect": {
+      "es-419": "¿Dónde está la estación?",
+      "es-MX": "¿Dónde está la estación?",
+      "es-ES": "¿Dónde está la estación?",
+      "es-AR": "¿Dónde está la estación?"
+    },
+    "gloss": [],
+    "tags": [],
+    "reviewedBy": "",
+    "reviewedOn": ""
+  },
+  {
+    "id": "p0004",
+    "stage": 0,
+    "english": "I am at home.",
+    "spanishByDialect": {
+      "es-419": "Estoy en casa.",
+      "es-MX": "Estoy en casa.",
+      "es-ES": "Estoy en casa.",
+      "es-AR": "Estoy en casa."
+    },
+    "gloss": [],
+    "tags": [],
+    "reviewedBy": "",
+    "reviewedOn": ""
+  },
+  {
+    "id": "p0005",
+    "stage": 1,
+    "english": "I am going to the park today.",
+    "spanishByDialect": {
+      "es-419": "Hoy voy al parque.",
+      "es-MX": "Hoy voy al parque.",
+      "es-ES": "Hoy voy al parque.",
+      "es-AR": "Hoy voy al parque."
+    },
+    "gloss": [],
+    "tags": [],
+    "reviewedBy": "",
+    "reviewedOn": ""
+  },
+  {
+    "id": "p0006",
+    "stage": 1,
+    "english": "We eat at home.",
+    "spanishByDialect": {
+      "es-419": "Comemos en casa.",
+      "es-MX": "Comemos en casa.",
+      "es-ES": "Comemos en casa.",
+      "es-AR": "Comemos en casa."
+    },
+    "gloss": [],
+    "tags": [],
+    "reviewedBy": "",
+    "reviewedOn": ""
+  },
+  {
+    "id": "p0007",
+    "stage": 1,
+    "english": "She works in the morning.",
+    "spanishByDialect": {
+      "es-419": "Ella trabaja por la mañana.",
+      "es-MX": "Ella trabaja por la mañana.",
+      "es-ES": "Ella trabaja por la mañana.",
+      "es-AR": "Ella trabaja por la mañana."
+    },
+    "gloss": [],
+    "tags": [],
+    "reviewedBy": "",
+    "reviewedOn": ""
+  },
+  {
+    "id": "p0008",
+    "stage": 2,
+    "english": "Yesterday I went to the market.",
+    "spanishByDialect": {
+      "es-419": "Ayer fui al mercado.",
+      "es-MX": "Ayer fui al mercado.",
+      "es-ES": "Ayer fui al mercado.",
+      "es-AR": "Ayer fui al mercado."
+    },
+    "gloss": [],
+    "tags": [],
+    "reviewedBy": "",
+    "reviewedOn": ""
+  },
+  {
+    "id": "p0009",
+    "stage": 2,
+    "english": "We bought fresh fruit.",
+    "spanishByDialect": {
+      "es-419": "Compramos fruta fresca.",
+      "es-MX": "Compramos fruta fresca.",
+      "es-ES": "Compramos fruta fresca.",
+      "es-AR": "Compramos fruta fresca."
+    },
+    "gloss": [],
+    "tags": [],
+    "reviewedBy": "",
+    "reviewedOn": ""
+  },
+  {
+    "id": "p0010",
+    "stage": 3,
+    "english": "When I have time, I read a book.",
+    "spanishByDialect": {
+      "es-419": "Cuando tengo tiempo, leo un libro.",
+      "es-MX": "Cuando tengo tiempo, leo un libro.",
+      "es-ES": "Cuando tengo tiempo, leo un libro.",
+      "es-AR": "Cuando tengo tiempo, leo un libro."
+    },
+    "gloss": [],
+    "tags": [],
+    "reviewedBy": "",
+    "reviewedOn": ""
+  },
+  {
+    "stage": 0,
+    "english": "I have coffee.",
+    "spanishByDialect": {
+      "es-419": "Tengo café."
+    },
+    "gloss": [],
+    "tags": [
+      "possession"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0011"
+  },
+  {
+    "stage": 0,
+    "english": "I want water.",
+    "spanishByDialect": {
+      "es-419": "Quiero agua."
+    },
+    "gloss": [],
+    "tags": [
+      "want"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0012"
+  },
+  {
+    "stage": 0,
+    "english": "Where is the station?",
+    "spanishByDialect": {
+      "es-419": "¿Dónde está la estación?"
+    },
+    "gloss": [],
+    "tags": [
+      "questions"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0013"
+  },
+  {
+    "stage": 0,
+    "english": "I am at home.",
+    "spanishByDialect": {
+      "es-419": "Estoy en casa."
+    },
+    "gloss": [],
+    "tags": [
+      "location"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0014"
+  },
+  {
+    "stage": 0,
+    "english": "What is your name?",
+    "spanishByDialect": {
+      "es-419": "¿Cómo te llamas?"
+    },
+    "gloss": [],
+    "tags": [
+      "questions",
+      "greetings"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0015"
+  },
+  {
+    "stage": 0,
+    "english": "My name is Ana.",
+    "spanishByDialect": {
+      "es-419": "Me llamo Ana."
+    },
+    "gloss": [],
+    "tags": [
+      "greetings"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0016"
+  },
+  {
+    "stage": 0,
+    "english": "I am hungry.",
+    "spanishByDialect": {
+      "es-419": "Tengo hambre."
+    },
+    "gloss": [],
+    "tags": [
+      "feelings"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0017"
+  },
+  {
+    "stage": 0,
+    "english": "I am thirsty.",
+    "spanishByDialect": {
+      "es-419": "Tengo sed."
+    },
+    "gloss": [],
+    "tags": [
+      "feelings"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0018"
+  },
+  {
+    "stage": 0,
+    "english": "I don't understand.",
+    "spanishByDialect": {
+      "es-419": "No entiendo."
+    },
+    "gloss": [],
+    "tags": [
+      "negation"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0019"
+  },
+  {
+    "stage": 0,
+    "english": "I don't know.",
+    "spanishByDialect": {
+      "es-419": "No sé."
+    },
+    "gloss": [],
+    "tags": [
+      "negation"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0020"
+  },
+  {
+    "stage": 0,
+    "english": "Where are you from?",
+    "spanishByDialect": {
+      "es-419": "¿De dónde eres?"
+    },
+    "gloss": [],
+    "tags": [
+      "questions"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0021"
+  },
+  {
+    "stage": 0,
+    "english": "I am from Canada.",
+    "spanishByDialect": {
+      "es-419": "Soy de Canadá."
+    },
+    "gloss": [],
+    "tags": [
+      "identity"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0022"
+  },
+  {
+    "stage": 0,
+    "english": "How are you?",
+    "spanishByDialect": {
+      "es-419": "¿Cómo estás?"
+    },
+    "gloss": [],
+    "tags": [
+      "greetings",
+      "questions"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0023"
+  },
+  {
+    "stage": 0,
+    "english": "I am fine, thank you.",
+    "spanishByDialect": {
+      "es-419": "Estoy bien, gracias."
+    },
+    "gloss": [],
+    "tags": [
+      "greetings"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0024"
+  },
+  {
+    "stage": 0,
+    "english": "What time is it?",
+    "spanishByDialect": {
+      "es-419": "¿Qué hora es?"
+    },
+    "gloss": [],
+    "tags": [
+      "questions",
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0025"
+  },
+  {
+    "stage": 0,
+    "english": "It is two o'clock.",
+    "spanishByDialect": {
+      "es-419": "Son las dos."
+    },
+    "gloss": [],
+    "tags": [
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0026"
+  },
+  {
+    "stage": 0,
+    "english": "I have two children.",
+    "spanishByDialect": {
+      "es-419": "Tengo dos hijos."
+    },
+    "gloss": [],
+    "tags": [
+      "numbers",
+      "family"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0027"
+  },
+  {
+    "stage": 0,
+    "english": "I need a doctor.",
+    "spanishByDialect": {
+      "es-419": "Necesito un médico."
+    },
+    "gloss": [],
+    "tags": [
+      "needs"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0028"
+  },
+  {
+    "stage": 0,
+    "english": "Who is that?",
+    "spanishByDialect": {
+      "es-419": "¿Quién es ese?"
+    },
+    "gloss": [],
+    "tags": [
+      "questions"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0029"
+  },
+  {
+    "stage": 0,
+    "english": "That is my brother.",
+    "spanishByDialect": {
+      "es-419": "Ese es mi hermano."
+    },
+    "gloss": [],
+    "tags": [
+      "family"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0030"
+  },
+  {
+    "stage": 0,
+    "english": "I want three apples.",
+    "spanishByDialect": {
+      "es-419": "Quiero tres manzanas."
+    },
+    "gloss": [],
+    "tags": [
+      "numbers",
+      "food"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0031"
+  },
+  {
+    "stage": 0,
+    "english": "The bathroom is here.",
+    "spanishByDialect": {
+      "es-419": "El baño está aquí."
+    },
+    "gloss": [],
+    "tags": [
+      "location"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0032"
+  },
+  {
+    "stage": 0,
+    "english": "I am not tired.",
+    "spanishByDialect": {
+      "es-419": "No estoy cansado."
+    },
+    "gloss": [],
+    "tags": [
+      "negation",
+      "feelings"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0033"
+  },
+  {
+    "stage": 0,
+    "english": "Do you have water?",
+    "spanishByDialect": {
+      "es-419": "¿Tienes agua?"
+    },
+    "gloss": [],
+    "tags": [
+      "questions"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0034"
+  },
+  {
+    "stage": 0,
+    "english": "I like coffee.",
+    "spanishByDialect": {
+      "es-419": "Me gusta el café."
+    },
+    "gloss": [],
+    "tags": [
+      "preferences"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0035"
+  },
+  {
+    "stage": 0,
+    "english": "I don't like coffee.",
+    "spanishByDialect": {
+      "es-419": "No me gusta el café."
+    },
+    "gloss": [],
+    "tags": [
+      "negation",
+      "preferences"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0036"
+  },
+  {
+    "stage": 0,
+    "english": "I am going to the store.",
+    "spanishByDialect": {
+      "es-419": "Voy a la tienda."
+    },
+    "gloss": [],
+    "tags": [
+      "movement"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0037"
+  },
+  {
+    "stage": 0,
+    "english": "I have five dollars.",
+    "spanishByDialect": {
+      "es-419": "Tengo cinco dólares."
+    },
+    "gloss": [],
+    "tags": [
+      "numbers"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0038"
+  },
+  {
+    "stage": 0,
+    "english": "When is the bus?",
+    "spanishByDialect": {
+      "es-419": "¿Cuándo es el autobús?"
+    },
+    "gloss": [],
+    "tags": [
+      "questions",
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0039"
+  },
+  {
+    "stage": 0,
+    "english": "The bus is at ten.",
+    "spanishByDialect": {
+      "es-419": "El autobús es a las diez."
+    },
+    "gloss": [],
+    "tags": [
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0040"
+  },
+  {
+    "stage": 0,
+    "english": "I want a table for two.",
+    "spanishByDialect": {
+      "es-419": "Quiero una mesa para dos."
+    },
+    "gloss": [],
+    "tags": [
+      "numbers"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0041"
+  },
+  {
+    "stage": 0,
+    "english": "I am a student.",
+    "spanishByDialect": {
+      "es-419": "Soy estudiante."
+    },
+    "gloss": [],
+    "tags": [
+      "identity"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0042"
+  },
+  {
+    "stage": 0,
+    "english": "I am not a doctor.",
+    "spanishByDialect": {
+      "es-419": "No soy médico."
+    },
+    "gloss": [],
+    "tags": [
+      "negation",
+      "identity"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0043"
+  },
+  {
+    "stage": 0,
+    "english": "Where do you live?",
+    "spanishByDialect": {
+      "es-419": "¿Dónde vives?"
+    },
+    "gloss": [],
+    "tags": [
+      "questions"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0044"
+  },
+  {
+    "stage": 0,
+    "english": "I live in the city.",
+    "spanishByDialect": {
+      "es-419": "Vivo en la ciudad."
+    },
+    "gloss": [],
+    "tags": [
+      "location"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0045"
+  },
+  {
+    "stage": 0,
+    "english": "I have ten dollars.",
+    "spanishByDialect": {
+      "es-419": "Tengo diez dólares."
+    },
+    "gloss": [],
+    "tags": [
+      "numbers"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0046"
+  },
+  {
+    "stage": 0,
+    "english": "What do you want?",
+    "spanishByDialect": {
+      "es-419": "¿Qué quieres?"
+    },
+    "gloss": [],
+    "tags": [
+      "questions"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0047"
+  },
+  {
+    "stage": 0,
+    "english": "I want nothing.",
+    "spanishByDialect": {
+      "es-419": "No quiero nada."
+    },
+    "gloss": [],
+    "tags": [
+      "negation"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0048"
+  },
+  {
+    "stage": 0,
+    "english": "I am at the airport.",
+    "spanishByDialect": {
+      "es-419": "Estoy en el aeropuerto."
+    },
+    "gloss": [],
+    "tags": [
+      "location"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0049"
+  },
+  {
+    "stage": 0,
+    "english": "I have a reservation.",
+    "spanishByDialect": {
+      "es-419": "Tengo una reserva."
+    },
+    "gloss": [],
+    "tags": [
+      "travel"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0050"
+  },
+  {
+    "stage": 1,
+    "english": "I am going to the park today.",
+    "spanishByDialect": {
+      "es-419": "Voy a ir al parque hoy."
+    },
+    "gloss": [],
+    "tags": [
+      "daily-plan"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0051"
+  },
+  {
+    "stage": 1,
+    "english": "We eat at home.",
+    "spanishByDialect": {
+      "es-419": "Comemos en casa."
+    },
+    "gloss": [],
+    "tags": [
+      "daily-life"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0052"
+  },
+  {
+    "stage": 1,
+    "english": "She works in the morning.",
+    "spanishByDialect": {
+      "es-419": "Ella trabaja en la mañana."
+    },
+    "gloss": [],
+    "tags": [
+      "daily-life",
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0053"
+  },
+  {
+    "stage": 1,
+    "english": "I study Spanish every day.",
+    "spanishByDialect": {
+      "es-419": "Estudio español todos los días."
+    },
+    "gloss": [],
+    "tags": [
+      "daily-life",
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0054"
+  },
+  {
+    "stage": 1,
+    "english": "He writes letters to his family.",
+    "spanishByDialect": {
+      "es-419": "Él escribe cartas a su familia."
+    },
+    "gloss": [],
+    "tags": [
+      "family"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0055"
+  },
+  {
+    "stage": 1,
+    "english": "We live near the park.",
+    "spanishByDialect": {
+      "es-419": "Vivimos cerca del parque."
+    },
+    "gloss": [],
+    "tags": [
+      "location"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0056"
+  },
+  {
+    "stage": 1,
+    "english": "I am going to call you tomorrow.",
+    "spanishByDialect": {
+      "es-419": "Te voy a llamar mañana."
+    },
+    "gloss": [],
+    "tags": [
+      "time",
+      "future"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0057"
+  },
+  {
+    "stage": 1,
+    "english": "I don't work on Sundays.",
+    "spanishByDialect": {
+      "es-419": "No trabajo los domingos."
+    },
+    "gloss": [],
+    "tags": [
+      "negation",
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0058"
+  },
+  {
+    "stage": 1,
+    "english": "They drink juice in the morning.",
+    "spanishByDialect": {
+      "es-419": "Ellos beben jugo en la mañana."
+    },
+    "gloss": [],
+    "tags": [
+      "daily-life"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0059"
+  },
+  {
+    "stage": 1,
+    "english": "I am going to buy bread.",
+    "spanishByDialect": {
+      "es-419": "Voy a comprar pan."
+    },
+    "gloss": [],
+    "tags": [
+      "daily-plan"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0060"
+  },
+  {
+    "stage": 1,
+    "english": "We open the store at nine.",
+    "spanishByDialect": {
+      "es-419": "Abrimos la tienda a las nueve."
+    },
+    "gloss": [],
+    "tags": [
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0061"
+  },
+  {
+    "stage": 1,
+    "english": "I always walk to work.",
+    "spanishByDialect": {
+      "es-419": "Siempre camino al trabajo."
+    },
+    "gloss": [],
+    "tags": [
+      "daily-life"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0062"
+  },
+  {
+    "stage": 1,
+    "english": "She never eats meat.",
+    "spanishByDialect": {
+      "es-419": "Ella nunca come carne."
+    },
+    "gloss": [],
+    "tags": [
+      "negation"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0063"
+  },
+  {
+    "stage": 1,
+    "english": "We are going to travel next week.",
+    "spanishByDialect": {
+      "es-419": "Vamos a viajar la próxima semana."
+    },
+    "gloss": [],
+    "tags": [
+      "future",
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0064"
+  },
+  {
+    "stage": 1,
+    "english": "I read the news every morning.",
+    "spanishByDialect": {
+      "es-419": "Leo las noticias cada mañana."
+    },
+    "gloss": [],
+    "tags": [
+      "daily-life",
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0065"
+  },
+  {
+    "stage": 1,
+    "english": "He runs in the park on weekends.",
+    "spanishByDialect": {
+      "es-419": "Él corre en el parque los fines de semana."
+    },
+    "gloss": [],
+    "tags": [
+      "daily-life",
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0066"
+  },
+  {
+    "stage": 1,
+    "english": "I don't understand this word.",
+    "spanishByDialect": {
+      "es-419": "No entiendo esta palabra."
+    },
+    "gloss": [],
+    "tags": [
+      "negation"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0067"
+  },
+  {
+    "stage": 1,
+    "english": "We learn Spanish together.",
+    "spanishByDialect": {
+      "es-419": "Aprendemos español juntos."
+    },
+    "gloss": [],
+    "tags": [
+      "daily-life"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0068"
+  },
+  {
+    "stage": 1,
+    "english": "I am going to open a window.",
+    "spanishByDialect": {
+      "es-419": "Voy a abrir una ventana."
+    },
+    "gloss": [],
+    "tags": [
+      "daily-plan"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0069"
+  },
+  {
+    "stage": 1,
+    "english": "They need help with the car.",
+    "spanishByDialect": {
+      "es-419": "Ellos necesitan ayuda con el carro."
+    },
+    "gloss": [],
+    "tags": [
+      "needs"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0070"
+  },
+  {
+    "stage": 1,
+    "english": "I sell vegetables at the market.",
+    "spanishByDialect": {
+      "es-419": "Vendo verduras en el mercado."
+    },
+    "gloss": [],
+    "tags": [
+      "work"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0071"
+  },
+  {
+    "stage": 1,
+    "english": "We decide together.",
+    "spanishByDialect": {
+      "es-419": "Decidimos juntos."
+    },
+    "gloss": [],
+    "tags": [
+      "daily-life"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0072"
+  },
+  {
+    "stage": 1,
+    "english": "I am going to receive a package.",
+    "spanishByDialect": {
+      "es-419": "Voy a recibir un paquete."
+    },
+    "gloss": [],
+    "tags": [
+      "daily-plan"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0073"
+  },
+  {
+    "stage": 1,
+    "english": "She doesn't drink coffee at night.",
+    "spanishByDialect": {
+      "es-419": "Ella no bebe café en la noche."
+    },
+    "gloss": [],
+    "tags": [
+      "negation",
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0074"
+  },
+  {
+    "stage": 1,
+    "english": "We study at the library every afternoon.",
+    "spanishByDialect": {
+      "es-419": "Estudiamos en la biblioteca cada tarde."
+    },
+    "gloss": [],
+    "tags": [
+      "daily-life",
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0075"
+  },
+  {
+    "stage": 1,
+    "english": "I am going to watch a movie tonight.",
+    "spanishByDialect": {
+      "es-419": "Voy a ver una película esta noche."
+    },
+    "gloss": [],
+    "tags": [
+      "future",
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0076"
+  },
+  {
+    "stage": 1,
+    "english": "He doesn't work on weekends.",
+    "spanishByDialect": {
+      "es-419": "Él no trabaja los fines de semana."
+    },
+    "gloss": [],
+    "tags": [
+      "negation",
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0077"
+  },
+  {
+    "stage": 1,
+    "english": "I need to write an email.",
+    "spanishByDialect": {
+      "es-419": "Necesito escribir un correo."
+    },
+    "gloss": [],
+    "tags": [
+      "needs"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0078"
+  },
+  {
+    "stage": 1,
+    "english": "We never arrive late.",
+    "spanishByDialect": {
+      "es-419": "Nunca llegamos tarde."
+    },
+    "gloss": [],
+    "tags": [
+      "negation",
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0079"
+  },
+  {
+    "stage": 1,
+    "english": "I am going to clean the house tomorrow.",
+    "spanishByDialect": {
+      "es-419": "Voy a limpiar la casa mañana."
+    },
+    "gloss": [],
+    "tags": [
+      "daily-plan",
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0080"
+  },
+  {
+    "stage": 1,
+    "english": "She lives with her parents.",
+    "spanishByDialect": {
+      "es-419": "Ella vive con sus padres."
+    },
+    "gloss": [],
+    "tags": [
+      "family"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0081"
+  },
+  {
+    "stage": 1,
+    "english": "I always drink water in the morning.",
+    "spanishByDialect": {
+      "es-419": "Siempre bebo agua en la mañana."
+    },
+    "gloss": [],
+    "tags": [
+      "daily-life"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0082"
+  },
+  {
+    "stage": 1,
+    "english": "We don't eat sugar.",
+    "spanishByDialect": {
+      "es-419": "No comemos azúcar."
+    },
+    "gloss": [],
+    "tags": [
+      "negation"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0083"
+  },
+  {
+    "stage": 1,
+    "english": "I am going to visit my grandmother.",
+    "spanishByDialect": {
+      "es-419": "Voy a visitar a mi abuela."
+    },
+    "gloss": [],
+    "tags": [
+      "family",
+      "future"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0084"
+  },
+  {
+    "stage": 1,
+    "english": "He writes a letter every month.",
+    "spanishByDialect": {
+      "es-419": "Él escribe una carta cada mes."
+    },
+    "gloss": [],
+    "tags": [
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0085"
+  },
+  {
+    "stage": 1,
+    "english": "We walk to school together.",
+    "spanishByDialect": {
+      "es-419": "Caminamos juntos a la escuela."
+    },
+    "gloss": [],
+    "tags": [
+      "daily-life"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0086"
+  },
+  {
+    "stage": 1,
+    "english": "I am going to answer the phone.",
+    "spanishByDialect": {
+      "es-419": "Voy a contestar el teléfono."
+    },
+    "gloss": [],
+    "tags": [
+      "daily-plan"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0087"
+  },
+  {
+    "stage": 1,
+    "english": "She doesn't need more time.",
+    "spanishByDialect": {
+      "es-419": "Ella no necesita más tiempo."
+    },
+    "gloss": [],
+    "tags": [
+      "negation"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0088"
+  },
+  {
+    "stage": 1,
+    "english": "We travel often in the summer.",
+    "spanishByDialect": {
+      "es-419": "Viajamos con frecuencia en el verano."
+    },
+    "gloss": [],
+    "tags": [
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0089"
+  },
+  {
+    "stage": 1,
+    "english": "I am going to finish this today.",
+    "spanishByDialect": {
+      "es-419": "Voy a terminar esto hoy."
+    },
+    "gloss": [],
+    "tags": [
+      "daily-plan",
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0090"
+  },
+  {
+    "stage": 2,
+    "english": "Yesterday I went to the market.",
+    "spanishByDialect": {
+      "es-419": "Ayer fui al mercado."
+    },
+    "gloss": [],
+    "tags": [
+      "past"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0091"
+  },
+  {
+    "stage": 2,
+    "english": "We bought fresh fruit.",
+    "spanishByDialect": {
+      "es-419": "Compramos fruta fresca."
+    },
+    "gloss": [],
+    "tags": [
+      "past"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0092"
+  },
+  {
+    "stage": 2,
+    "english": "I woke up early yesterday.",
+    "spanishByDialect": {
+      "es-419": "Ayer me desperté temprano."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "reflexive"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0093"
+  },
+  {
+    "stage": 2,
+    "english": "She got dressed quickly.",
+    "spanishByDialect": {
+      "es-419": "Ella se vistió rápido."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "reflexive"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0094"
+  },
+  {
+    "stage": 2,
+    "english": "I saw him at the party.",
+    "spanishByDialect": {
+      "es-419": "Lo vi en la fiesta."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "pronoun"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0095"
+  },
+  {
+    "stage": 2,
+    "english": "We ate dinner at eight.",
+    "spanishByDialect": {
+      "es-419": "Cenamos a las ocho."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0096"
+  },
+  {
+    "stage": 2,
+    "english": "I called her this morning.",
+    "spanishByDialect": {
+      "es-419": "La llamé esta mañana."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "pronoun"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0097"
+  },
+  {
+    "stage": 2,
+    "english": "They arrived late last night.",
+    "spanishByDialect": {
+      "es-419": "Llegaron tarde anoche."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0098"
+  },
+  {
+    "stage": 2,
+    "english": "I showered before breakfast.",
+    "spanishByDialect": {
+      "es-419": "Me duché antes del desayuno."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "reflexive"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0099"
+  },
+  {
+    "stage": 2,
+    "english": "We visited my grandparents last week.",
+    "spanishByDialect": {
+      "es-419": "Visitamos a mis abuelos la semana pasada."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "family"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0100"
+  },
+  {
+    "stage": 2,
+    "english": "I found my keys.",
+    "spanishByDialect": {
+      "es-419": "Encontré mis llaves."
+    },
+    "gloss": [],
+    "tags": [
+      "past"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0101"
+  },
+  {
+    "stage": 2,
+    "english": "She didn't answer the phone.",
+    "spanishByDialect": {
+      "es-419": "Ella no contestó el teléfono."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "negation"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0102"
+  },
+  {
+    "stage": 2,
+    "english": "We cleaned the house yesterday.",
+    "spanishByDialect": {
+      "es-419": "Limpiamos la casa ayer."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0103"
+  },
+  {
+    "stage": 2,
+    "english": "I forgot my umbrella.",
+    "spanishByDialect": {
+      "es-419": "Olvidé mi paraguas."
+    },
+    "gloss": [],
+    "tags": [
+      "past"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0104"
+  },
+  {
+    "stage": 2,
+    "english": "He sat down next to me.",
+    "spanishByDialect": {
+      "es-419": "Se sentó a mi lado."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "reflexive"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0105"
+  },
+  {
+    "stage": 2,
+    "english": "I bought it yesterday.",
+    "spanishByDialect": {
+      "es-419": "Lo compré ayer."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "pronoun"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0106"
+  },
+  {
+    "stage": 2,
+    "english": "We fell asleep early.",
+    "spanishByDialect": {
+      "es-419": "Nos dormimos temprano."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "reflexive"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0107"
+  },
+  {
+    "stage": 2,
+    "english": "She told me the truth.",
+    "spanishByDialect": {
+      "es-419": "Ella me dijo la verdad."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "pronoun"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0108"
+  },
+  {
+    "stage": 2,
+    "english": "I didn't see them yesterday.",
+    "spanishByDialect": {
+      "es-419": "No los vi ayer."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "negation",
+      "pronoun"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0109"
+  },
+  {
+    "stage": 2,
+    "english": "We walked for two hours.",
+    "spanishByDialect": {
+      "es-419": "Caminamos por dos horas."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0110"
+  },
+  {
+    "stage": 2,
+    "english": "I washed my hands before eating.",
+    "spanishByDialect": {
+      "es-419": "Me lavé las manos antes de comer."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "reflexive"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0111"
+  },
+  {
+    "stage": 2,
+    "english": "They left the keys on the table.",
+    "spanishByDialect": {
+      "es-419": "Dejaron las llaves en la mesa."
+    },
+    "gloss": [],
+    "tags": [
+      "past"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0112"
+  },
+  {
+    "stage": 2,
+    "english": "I helped her with the bags.",
+    "spanishByDialect": {
+      "es-419": "La ayudé con las bolsas."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "pronoun"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0113"
+  },
+  {
+    "stage": 2,
+    "english": "We got up at six.",
+    "spanishByDialect": {
+      "es-419": "Nos levantamos a las seis."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "reflexive",
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0114"
+  },
+  {
+    "stage": 2,
+    "english": "He gave me the address.",
+    "spanishByDialect": {
+      "es-419": "Él me dio la dirección."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "pronoun"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0115"
+  },
+  {
+    "stage": 2,
+    "english": "I didn't finish the book.",
+    "spanishByDialect": {
+      "es-419": "No terminé el libro."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "negation"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0116"
+  },
+  {
+    "stage": 2,
+    "english": "We talked for an hour.",
+    "spanishByDialect": {
+      "es-419": "Hablamos por una hora."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0117"
+  },
+  {
+    "stage": 2,
+    "english": "She lost her phone.",
+    "spanishByDialect": {
+      "es-419": "Ella perdió su teléfono."
+    },
+    "gloss": [],
+    "tags": [
+      "past"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0118"
+  },
+  {
+    "stage": 2,
+    "english": "I met him last year.",
+    "spanishByDialect": {
+      "es-419": "Lo conocí el año pasado."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "pronoun",
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0119"
+  },
+  {
+    "stage": 2,
+    "english": "We stayed at a hotel.",
+    "spanishByDialect": {
+      "es-419": "Nos quedamos en un hotel."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "reflexive"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0120"
+  },
+  {
+    "stage": 2,
+    "english": "I didn't bring my umbrella.",
+    "spanishByDialect": {
+      "es-419": "No traje mi paraguas."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "negation"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0121"
+  },
+  {
+    "stage": 2,
+    "english": "They opened the store early.",
+    "spanishByDialect": {
+      "es-419": "Abrieron la tienda temprano."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0122"
+  },
+  {
+    "stage": 2,
+    "english": "I sent her a message.",
+    "spanishByDialect": {
+      "es-419": "Le mandé un mensaje."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "pronoun"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0123"
+  },
+  {
+    "stage": 2,
+    "english": "We moved to this city two years ago.",
+    "spanishByDialect": {
+      "es-419": "Nos mudamos a esta ciudad hace dos años."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "reflexive",
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0124"
+  },
+  {
+    "stage": 2,
+    "english": "She didn't call me back.",
+    "spanishByDialect": {
+      "es-419": "Ella no me devolvió la llamada."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "negation",
+      "pronoun"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0125"
+  },
+  {
+    "stage": 2,
+    "english": "I paid for dinner.",
+    "spanishByDialect": {
+      "es-419": "Pagué la cena."
+    },
+    "gloss": [],
+    "tags": [
+      "past"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0126"
+  },
+  {
+    "stage": 2,
+    "english": "We missed the bus.",
+    "spanishByDialect": {
+      "es-419": "Perdimos el autobús."
+    },
+    "gloss": [],
+    "tags": [
+      "past"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0127"
+  },
+  {
+    "stage": 2,
+    "english": "He explained the problem to me.",
+    "spanishByDialect": {
+      "es-419": "Él me explicó el problema."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "pronoun"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0128"
+  },
+  {
+    "stage": 2,
+    "english": "I didn't sleep well last night.",
+    "spanishByDialect": {
+      "es-419": "No dormí bien anoche."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "negation",
+      "time"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0129"
+  },
+  {
+    "stage": 2,
+    "english": "We celebrated her birthday.",
+    "spanishByDialect": {
+      "es-419": "Celebramos su cumpleaños."
+    },
+    "gloss": [],
+    "tags": [
+      "past",
+      "family"
+    ],
+    "reviewedBy": "",
+    "reviewedOn": "",
+    "id": "p0130"
+  }
+]

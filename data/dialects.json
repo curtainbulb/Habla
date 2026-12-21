@@ -1,0 +1,59 @@
+{
+  "es-419": {
+    "label": "Latin American neutral",
+    "pronouns": "tú / ustedes",
+    "note": "Avoid strong regionalisms; the onboarding default.",
+    "lexicalOverrides": [
+      { "neutral": "computadora", "local": "computadora", "note": "Neutral term, widely understood." },
+      { "neutral": "celular", "local": "celular", "note": "Neutral term for mobile phone." },
+      { "neutral": "jugo", "local": "jugo", "note": "Neutral term for juice." },
+      { "neutral": "estacionar", "local": "estacionar", "note": "Neutral term for to park (a car)." }
+    ],
+    "reviewedBy": "",
+    "reviewedOn": ""
+  },
+  "es-MX": {
+    "label": "Mexico",
+    "pronouns": "tú / ustedes",
+    "note": "coger is vulgar in this dialect; seseo (no distinción).",
+    "lexicalOverrides": [
+      { "neutral": "computadora", "local": "computadora", "note": "Standard in Mexico." },
+      { "neutral": "carro", "local": "coche", "note": "coche is the common Mexican term for car." },
+      { "neutral": "jugo", "local": "jugo", "note": "Standard in Mexico." },
+      { "neutral": "estacionar", "local": "estacionar", "note": "Standard in Mexico, to park." },
+      { "neutral": "ahora", "local": "ahorita", "note": "ahorita (\"right now\"/\"in a bit\", context-dependent) is distinctively Mexican." }
+    ],
+    "reviewedBy": "",
+    "reviewedOn": ""
+  },
+  "es-ES": {
+    "label": "Spain",
+    "pronouns": "tú / vosotros",
+    "note": "Uses vosotros for informal groups; distinción (c/z as /θ/); coger means \"take\", not vulgar here.",
+    "lexicalOverrides": [
+      { "neutral": "computadora", "local": "ordenador", "note": "Spain uses ordenador, not computadora." },
+      { "neutral": "celular", "local": "móvil", "note": "Spain uses móvil, not celular." },
+      { "neutral": "carro", "local": "coche", "note": "Spain uses coche for car." },
+      { "neutral": "jugo", "local": "zumo", "note": "Spain uses zumo, not jugo." },
+      { "neutral": "papa", "local": "patata", "note": "Spain uses patata, not papa, for potato." },
+      { "neutral": "estacionar", "local": "aparcar", "note": "Spain uses aparcar, not estacionar, to park." }
+    ],
+    "reviewedBy": "",
+    "reviewedOn": ""
+  },
+  "es-AR": {
+    "label": "Argentina",
+    "pronouns": "vos / ustedes",
+    "note": "Voseo verb forms (vos tenés); coger is vulgar; sh-like ll/y sound.",
+    "lexicalOverrides": [
+      { "neutral": "computadora", "local": "computadora", "note": "Standard in Argentina." },
+      { "neutral": "celular", "local": "celular", "note": "Standard in Argentina." },
+      { "neutral": "carro", "local": "auto", "note": "Argentina uses auto for car." },
+      { "neutral": "jugo", "local": "jugo", "note": "Standard in Argentina." },
+      { "neutral": "estacionar", "local": "estacionar", "note": "Standard in Argentina, to park." },
+      { "neutral": "autobús", "local": "colectivo", "note": "colectivo is the common Argentine term for city bus." }
+    ],
+    "reviewedBy": "",
+    "reviewedOn": ""
+  }
+}

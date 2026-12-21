@@ -1,0 +1,9 @@
+Habla application code is licensed under the MIT License.
+
+The optional learning data in data/ is separately licensed under
+CC BY-SA 4.0. Font files are distributed under the SIL Open Font License;
+see LICENSES.md and licenses/.
+
+Third-party runtime packages are listed in package-lock.json. Notable runtime
+licenses: Preact (MIT), Dexie (Apache-2.0), Zod (MIT), and ts-fsrs (MIT).
+Habla has no speech, audio, or ML model dependency in this build.

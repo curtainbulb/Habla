@@ -1,0 +1,44 @@
+name: Dialect correction
+description: Suggest a reviewed correction to learning content.
+title: "[Dialect]: "
+labels: [language-data]
+body:
+  - type: markdown
+    attributes:
+      value: Do not include copyrighted examples unless the license permits redistribution.
+  - type: dropdown
+    id: dialect
+    attributes:
+      label: Dialect
+      options:
+        - es-419
+        - es-MX
+        - es-ES
+        - es-AR
+    validations:
+      required: true
+  - type: input
+    id: phrase
+    attributes:
+      label: Phrase or pattern ID
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Correction and context
+      description: Explain register and regional scope.
+    validations:
+      required: true
+  - type: input
+    id: reviewer
+    attributes:
+      label: Reviewer qualification
+      description: Native or near-native familiarity with this dialect is required for promotion out of Experimental.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source or attribution
+      description: Include a source and its license when the correction is not your original contribution.
