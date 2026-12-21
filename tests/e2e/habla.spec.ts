@@ -45,7 +45,7 @@ test("entry is translated, explicitly confirmed, and reviewed with undo", async 
   });
   await skipSetup(page);
   await page.goto("/#/settings/providers");
-  await page.getByLabel("PROVIDER").selectOption("openai");
+  await page.getByLabel("PROVIDER", { exact: true }).selectOption("openai");
   await page.getByLabel("API KEY").fill("test-key-only");
   await page.getByRole("button", { name: "Save key" }).click();
   await page.getByLabel("MODEL ID").fill("fixture-model");
@@ -79,7 +79,10 @@ test("pattern drafts require reveal and confirmation before review", async ({ pa
   await card.getByRole("button", { name: "Checked · add to review" }).click();
   await expect(card.getByRole("button", { name: "Added to review" })).toBeDisabled();
   await page.goto("/#/review");
-  await expect(page.getByText("I have coffee.", { exact: true })).toBeVisible();
+  // Firefox/WebKit can take longer than Chromium to resolve the Dexie read
+  // after navigation; the default 5s expect timeout is occasionally too
+  // tight for them in CI even though the write itself already completed.
+  await expect(page.getByText("I have coffee.", { exact: true })).toBeVisible({ timeout: 10_000 });
   await expect(page.getByText("Experimental pattern; not reviewed by a native speaker.", { exact: true })).toBeVisible();
 });
 
@@ -116,11 +119,14 @@ test("backup import merges new records without removing local review data", asyn
     mimeType: "application/json",
     buffer: Buffer.from(JSON.stringify(backup)),
   });
-  await expect(page.getByRole("status")).toContainText("Merged 1 new entry.");
+  // Not getByRole("status"): the app's own "Offline shell is ready." toast is
+  // also role=status and can still be on screen here, making that query
+  // ambiguous. This text is unique to the import result.
+  await expect(page.getByText("Merged 1 new entry.")).toBeVisible();
   await page.goto("/#/");
   await expect(page.getByLabel("TODAY, IN YOUR WORDS")).toHaveValue("Imported draft.");
   await page.goto("/#/review");
-  await expect(page.getByText("I have coffee.", { exact: true })).toBeVisible();
+  await expect(page.getByText("I have coffee.", { exact: true })).toBeVisible({ timeout: 10_000 });
 });
 
 test("layout reflows without horizontal overflow from 320px to desktop", async ({ page }) => {

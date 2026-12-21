@@ -12,6 +12,9 @@ export default defineConfig({
   use: {
     baseURL: "http://127.0.0.1:4173",
     trace: "retain-on-failure",
+    // Pinned so the theme-toggle test's starting state is deterministic.
+    // Playwright's own default is "light"; this suite assumes "dark".
+    colorScheme: "dark",
   },
   projects: [
     {
