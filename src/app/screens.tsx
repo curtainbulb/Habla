@@ -89,7 +89,7 @@ export function CaptureScreen({ db, profile, onNavigate, onStoreChange }: Common
   const sources = useMemo(() => splitSentences(draft), [draft]);
   const providerReady = profile.provider !== "none" && Boolean(profile.providerModel) && (profile.provider === "ollama" || apiKeyPresent);
   const offlineBlocked = !navigator.onLine && profile.provider !== "ollama";
-  const submitReason = doNotSend ? "" : !draft.trim() ? "Write something first." : sources.length > 20 ? "Break this into 20 sentences or fewer." : offlineBlocked ? "Offline. Save this entry, or use a local provider." : profile.provider === "none" ? "Choose a provider in Settings." : !profile.providerModel ? "Select a model in Settings." : !providerReady ? "Add an API key in Settings." : "";
+  const submitReason = doNotSend ? "" : profile.provider === "none" ? "Choose a provider in Settings." : !profile.providerModel ? "Select a model in Settings." : offlineBlocked ? "Offline. Save this entry, or use a local provider." : !providerReady ? "Add an API key in Settings." : !draft.trim() ? "Write something first." : sources.length > 20 ? "Break this into 20 sentences or fewer." : "";
   const estimatedCostUsd = useMemo(() => {
     const perSentenceInputTokens = Math.ceil((draft.length / Math.max(sources.length, 1) + 400) / 4);
     const perSentenceOutputTokens = 220;
@@ -135,7 +135,7 @@ export function CaptureScreen({ db, profile, onNavigate, onStoreChange }: Common
         <p class="capture-description">Start in English. Build Spanish one clear sentence at a time.</p>
         <label class="field-label" for="journal-entry">TODAY, IN YOUR WORDS</label>
         <textarea id="journal-entry" class="journal-entry" rows={4} maxLength={2000} placeholder="I made breakfast and walked by the river…" spellcheck={false} value={draft} onInput={(event) => setDraft(event.currentTarget.value)} aria-describedby="entry-hint" />
-        <div class="entry-footer"><span id="entry-hint" class="entry-hint">Autosaved on this device. Nothing is sent until you choose Translate.</span>{draft.length >= 1600 && <span class="entry-count" aria-live="polite">{draft.length.toLocaleString()} / 2,000</span>}</div>
+        <div class="entry-footer"><span id="entry-hint" class="entry-hint">Autosaved on this device. Nothing is sent until you choose Translate.</span>{draft.length > 0 && <span class="entry-count" aria-live="polite">{draft.length.toLocaleString()} / 2,000</span>}</div>
         <label class="check-row send-choice"><input type="checkbox" checked={doNotSend} onChange={(event) => setDoNotSend(event.currentTarget.checked)} /><span>Keep this entry on this device</span></label>
         {!doNotSend && !working && providerReady && sources.length > 0 && <p class="field-help">{sources.length} sentence{sources.length === 1 ? "" : "s"} to {profile.provider} · ~${estimatedCostUsd.toFixed(4)} estimated</p>}
         {working ? (
